@@ -1,3 +1,6 @@
 Git commands
 Init
 Clone
+Status
+Add
+delete
